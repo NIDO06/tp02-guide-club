@@ -1,0 +1,5 @@
+#!/bin/sh
+if ! git show :README.md | grep -q '^# Guide du club$'; then
+echo 'Commit refusé. Titre attendu : # Guide du club'
+exit 1
+fi
